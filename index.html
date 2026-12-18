@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./icons/logo.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F5F4EF" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Tend" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>Tend</title>
+    <script>
+      // apply light/dark before the first paint (see src/lib/theme.ts)
+      try { var t = localStorage.getItem('mycal-theme') || 'system'; var d = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = d ? 'dark' : 'light'; if (d) document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0f1512') } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-C3DO35Rg.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CuEdadkc.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

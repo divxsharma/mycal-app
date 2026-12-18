@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tend">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#40AC70"/><stop offset="1" stop-color="#1C6844"/></linearGradient></defs>
+  <rect width="64" height="64" rx="15" fill="url(#g)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M17.00 49.50 C24.00 45.50 40.00 45.50 47.00 49.50" stroke="#FFFFFF" stroke-opacity="0.43" stroke-width="4.5"/>
+    <path d="M32.00 48.50 C32.00 42.00 31.60 36.00 32.00 30.50" stroke="#FFFFFF" stroke-width="4.2"/>
+  </g>
+  <path d="M31.50 33.00 C29.64 25.70 20.98 22.61 14.00 24.50 C16.82 31.15 24.61 36.05 31.50 33.00 Z" fill="#E2F6E9"/>
+  <path d="M32.50 30.00 C41.33 32.38 49.29 25.04 51.00 16.50 C42.35 15.52 32.92 20.87 32.50 30.00 Z" fill="#FFFFFF"/>
+  <g fill="none" stroke="#2E885A" stroke-linecap="round">
+    <path d="M35.83 27.57 C39.16 25.14 42.49 22.71 45.82 20.28" stroke-width="1.1"/>
+    <path d="M28.35 31.47 C25.20 29.94 22.05 28.41 18.90 26.88" stroke-width="1"/>
+  </g>
+</svg>

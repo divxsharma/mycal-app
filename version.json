@@ -1,0 +1,6 @@
+{
+  "versionName": "1.12.0",
+  "versionCode": 11200,
+  "notes": "Subway's five rice bowls, Regular and Large, in food search\nFlags foods whose calories don't fit their macros, and lets you fix a food's nutrition\nPrefers kJ from Open Food Facts when its kcal figure doesn't fit\nFix: the Workout screen no longer crashes on iPhone before the first set\nGroundwork for the iPhone app with Apple Health",
+  "date": "2026-12-18"
+}
