@@ -1,6 +1,6 @@
 {
-  "versionName": "1.12.2",
-  "versionCode": 11202,
-  "notes": "Let restaurant meals be logged in part, like half a pretzel",
-  "date": "2026-12-19"
+  "versionName": "1.12.3",
+  "versionCode": 11203,
+  "notes": "Rest timer buzzes your phone, and steps match your watch",
+  "date": "2026-12-22"
 }
